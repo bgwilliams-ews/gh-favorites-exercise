@@ -1,9 +1,7 @@
-<<<<<<< HEAD
 Peppermint Ice Cream
 Soft Pretzels
 Celery
-=======
+Pizza
 Amadeus
 The Fifth Element
 Captain Fantastic
->>>>>>> movies
